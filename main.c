@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+/*2つの整数の値を入れ替える関数*/
 void swap(int *left, int *right) {
     int tmp = *left;
     *left = *right;
@@ -22,7 +22,7 @@ int main(void)
         }
         if (min != idx) swap(&arr[idx], &arr[min]);
     }
-    
+    /*並び変えた結果を空白区切りで出力する*/
     for (idx = 0; idx < num; idx++)
     {
         printf("%d", arr[idx]);
